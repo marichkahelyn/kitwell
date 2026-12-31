@@ -1,0 +1,22 @@
+/* Усі кольори сайту зібрані тут. Зміни значення, і оновиться весь сайт. */
+:root {
+  --main: #0e4034;
+  --main-dark: #0a2f27;
+  --main-light: #1d6a55;
+  --soft: #d5eadd;
+  --accent: #ff8163;
+  --accent-hover: #ff9a81;
+  --accent-text: #2b0f07;
+  --sun: #ffd36b;
+  --text: #12302a;
+  --text-muted: #4b655d;
+  --border: #d3dfd8;
+
+  --font-title: 'Unbounded', 'Segoe UI', sans-serif;
+  --font-text: 'Onest', 'Segoe UI', sans-serif;
+
+  /* Передаємо наші значення в Bootstrap */
+  --bs-body-font-family: var(--font-text);
+  --bs-body-color: var(--text);
+  --bs-secondary-color: var(--text-muted);
+}
